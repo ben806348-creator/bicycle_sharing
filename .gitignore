@@ -1,19 +1,4 @@
-# 資料與模型檔太大，只留在本機
-*.pt
-*.pkl
-*.pth
-__pycache__/
 .ipynb_checkpoints/
-catboost_info/
+__pycache__/
+# 2GB 原始資料：放在 GitHub Releases
 data.csv
-
-# 報告沒用到的圖與測試檔（只留本機）
-cluster_model_comparison.png
-cluster_models_results.png
-departure_arrival_comparison.png
-image.png
-model_comparison.png
-model_comparison_cv.png
-model_results.png
-station_clusters.png
-test.ipynb
